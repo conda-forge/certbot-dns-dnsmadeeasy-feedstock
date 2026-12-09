@@ -1,5 +1,5 @@
 context:
-  version: "5.10.0"
+  version: "5.11.0"
 
 package:
   name: certbot-dns-dnsmadeeasy
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/certbot-dns-dnsmadeeasy/certbot_dns_dnsmadeeasy-${{ version }}.tar.gz
-  sha256: b1b6a05267efc89c6a53da919670bb1ecc573526bc36204eebe8e1bff4b89dd3
+  sha256: 070ca27c1662f936672100eb23359e4d938057176eb7516ff250ae71f8de1f16
 
 build:
   noarch: python
